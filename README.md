@@ -6,6 +6,9 @@ Playwright scripts that take over repetitive chores on websites.
 |---|---|
 | [`aranya_e_felling.spec.ts`](automations/aranya_e_felling.spec.ts) | Logs in to the Aranya eTimber portal and adds tree entries to a felling application. [Full guide](docs/aranya_e_felling.md) |
 
+The portal handles online applications for permission to fell trees on private land in
+Karnataka. See the [background](docs/aranya_e_felling.md#background) for details.
+
 > [!WARNING]
 > **This script writes to a live government portal, and it makes up the tree measurements.**
 > Length and girth are random numbers. Do not use it on a real application unless you first

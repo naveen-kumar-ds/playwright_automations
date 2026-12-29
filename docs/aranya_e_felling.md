@@ -5,12 +5,29 @@ Script: [`automations/aranya_e_felling.spec.ts`](../automations/aranya_e_felling
 Adds tree entries, one after another, to an application on the Aranya eTimber
 felling and transit portal.
 
+## Background
+
+Felling trees on private land in Karnataka needs permission under Section 8 of the Karnataka
+Preservation of Trees Act, 1976. It is also a citizen service under SAKALA.
+
+- The application (**Form-1**) is filed online, and the system identifies the responsible
+  Tree Officer and sends it to them.
+- The application indicates which supporting documents are required.
+- The system provides for each tree's geo-coordinates, height and girth, and for
+  recommendations at each stage until the application is disposed of.
+- Applicants can track the status online.
+
+This script covers only **part** of that process: entering species, length and girth on an
+application that already exists. It does not create Form-1, upload documents, enter
+geo-coordinates or track status.
+
 ## Before you run
 
 - [ ] **Measurements:** the script invents them (see [Values entered](#values-entered)).
       For a real application, change it to use measured values first.
 - [ ] **Which application:** the script picks a fixed row in the list, not an application
       number. Check that the row is the one you mean.
+- [ ] **Documents and geo-coordinates:** complete these on the portal as required.
 - [ ] **Species:** every entry uses dropdown value `37`. Check which species that is.
 - [ ] **Count:** `TREE_COUNT` matches the number of trees.
 - [ ] **Existing entries:** the script does not check for them, so running it again adds more.
