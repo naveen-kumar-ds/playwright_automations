@@ -17,6 +17,20 @@ Preservation of Trees Act, 1976. It is also a citizen service under SAKALA.
   recommendations at each stage until the application is disposed of.
 - Applicants can track the status online.
 
+### Who can apply and what happens
+
+Applicants need ownership rights over the land and trees. The Tree Officer inspects the trees,
+makes any enquiry needed, and may grant permission in full or in part, or refuse it.
+
+Documents include:
+
+- Tree ownership certificate from the Revenue Department
+- Survey sketch of the land from the Department of Land Records
+- Consent of any other owners with a share or right in the land or trees
+
+The list may not be complete. Check the portal and the
+[Karnataka Forest Department](https://aranya.gov.in/) for current requirements.
+
 This script covers only **part** of that process: entering species, length and girth on an
 application that already exists. It does not create Form-1, upload documents, enter
 geo-coordinates or track status.
